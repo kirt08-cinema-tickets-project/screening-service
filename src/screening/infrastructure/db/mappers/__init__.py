@@ -1,0 +1,1 @@
+from src.screening.infrastructure.db.mappers.screening_mapper import ScreeningMapper

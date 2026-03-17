@@ -1,0 +1,1 @@
+from src.screening.infrastructure.config.settings import settings

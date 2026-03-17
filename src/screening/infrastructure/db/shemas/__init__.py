@@ -1,0 +1,1 @@
+from src.screening.infrastructure.db.shemas.screening import ScreeningSchema

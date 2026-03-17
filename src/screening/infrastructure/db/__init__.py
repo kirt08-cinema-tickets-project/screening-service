@@ -1,0 +1,1 @@
+from src.screening.infrastructure.db.database import init_mongo
